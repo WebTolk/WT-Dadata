@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="library" method="upgrade">
+    <name>LIB_WEBTOLK_DADATA</name>
+    <libraryname>webtolk/dadata</libraryname>
+    <version>1.0.0</version>
+    <description>LIB_WEBTOLK_DADATA_XML_DESCRIPTION</description>
+    <author>WebTolk</author>
+    <namespace path="src">Webtolk\Dadata</namespace>
+    <scriptfile>script.php</scriptfile>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/lib_webtolk_dadata.ini</language>
+        <language tag="en-GB">en-GB/lib_webtolk_dadata.sys.ini</language>
+        <language tag="ru-RU">ru-RU/lib_webtolk_dadata.ini</language>
+        <language tag="ru-RU">ru-RU/lib_webtolk_dadata.sys.ini</language>
+    </languages>
+    <files>
+        <folder>src</folder>
+        <filename>script.php</filename>
+    </files>
+    <layouts folder="layouts" destination="libraries/webtolk/dadata">
+        <filename>fields/accountinfo.php</filename>
+    </layouts>
+</extension>

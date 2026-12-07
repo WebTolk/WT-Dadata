@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_WTDADATA</name>
+    <version>1.0.0</version>
+    <author>WebTolk</author>
+    <license>GNU General Public License version 3 or later.</license>
+    <description>PLG_SYSTEM_WTDADATA_XML_DESCRIPTION</description>
+    <namespace path="src">Webtolk\Plugin\System\Wtdadata</namespace>
+    <files>
+        <folder plugin="wtdadata">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages folder="language" client="administrator">
+        <language tag="en-GB">en-GB/plg_system_wtdadata.ini</language>
+        <language tag="en-GB">en-GB/plg_system_wtdadata.sys.ini</language>
+        <language tag="ru-RU">ru-RU/plg_system_wtdadata.ini</language>
+        <language tag="ru-RU">ru-RU/plg_system_wtdadata.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params" addfieldprefix="Webtolk\Dadata\Fields">
+            <fieldset name="basic">
+                <field
+                    name="plugininfo"
+                    type="plugininfo"
+                    addfieldprefix="Webtolk\Plugin\System\Wtdadata\Field"
+                    hiddenLabel="true"
+                    filter="unset"
+                />
+                <field name="accountinfo" type="accountinfo" hiddenLabel="true" filter="unset" />
+                <field
+                    name="api_key"
+                    type="password"
+                    label="PLG_SYSTEM_WTDADATA_API_KEY_LABEL"
+                    filter="raw"
+                    autocomplete="off"
+                />
+                <field
+                    name="secret_key"
+                    type="password"
+                    label="PLG_SYSTEM_WTDADATA_SECRET_KEY_LABEL"
+                    description="PLG_SYSTEM_WTDADATA_SECRET_KEY_DESC"
+                    filter="raw"
+                    autocomplete="off"
+                />
+                <field
+                    name="timeout"
+                    type="number"
+                    label="PLG_SYSTEM_WTDADATA_TIMEOUT_LABEL"
+                    default="10"
+                    min="1"
+                    step="1"
+                    filter="integer"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

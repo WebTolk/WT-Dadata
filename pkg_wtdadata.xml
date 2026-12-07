@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+    <name>PKG_WTDADATA</name>
+    <packagename>wtdadata</packagename>
+    <version>1.0.0</version>
+    <author>WebTolk</author>
+    <license>GNU General Public License version 3 or later.</license>
+    <description>PKG_WTDADATA_XML_DESCRIPTION</description>
+    <scriptfile>script.php</scriptfile>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/pkg_wtdadata.ini</language>
+        <language tag="en-GB">en-GB/pkg_wtdadata.sys.ini</language>
+        <language tag="ru-RU">ru-RU/pkg_wtdadata.ini</language>
+        <language tag="ru-RU">ru-RU/pkg_wtdadata.sys.ini</language>
+    </languages>
+    <files>
+        <folder type="library" id="webtolk/dadata">lib_webtolk_wtdadata</folder>
+        <folder type="plugin" id="wtdadata" group="system">plg_system_wtdadata</folder>
+    </files>
+    <updateservers>
+        <server type="extension" priority="1" name="WT Dadata updates">https://web-tolk.ru/jupdate?element=pkg_wtdadata</server>
+    </updateservers>
+    <changelogurl>https://web-tolk.ru/jchangelog?element=pkg_wtdadata</changelogurl>
+</extension>
